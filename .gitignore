@@ -1,0 +1,114 @@
+# ==================== 视频和媒体文件 ====================
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+*.webm
+*.m4v
+*.3gp
+
+# 音频文件
+*.mp3
+*.wav
+*.flac
+*.aac
+*.ogg
+*.m4a
+
+# 图片（除了必要的截图）
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.webp
+*.svg
+!imgs/*.png  # 保留图像识别用的截图
+
+# ==================== 数据库和缓存 ====================
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# ==================== Python ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+ENV/
+env/
+.venv/
+
+# ==================== 日志和临时文件 ====================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+*~
+
+# ==================== 浏览器数据（不包含账号配置） ====================
+profiles/*.db
+profiles/*.log
+profiles/*/Cache/
+profiles/*/Code Cache/
+profiles/*/GPUCache/
+profiles/*/Local Storage/
+profiles/*/Session Storage/
+profiles/*/IndexedDB/
+profiles/*/Cookies*
+profiles/*/History*
+profiles/*/Visited Links
+
+# ==================== 快捷方式 ====================
+快捷方式/*.lnk
+
+# ==================== IDE和编辑器 ====================
+.vscode/
+.idea/
+*.sublime-*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==================== 敏感文件 ====================
+.env
+.env.*
+*.env
+credentials.json
+secrets.json
+*.pem
+*.key
+*.crt
+
+# ==================== 其他 ====================
+node_modules/
+.npm
+.yarn
+*.lock
+package-lock.json
+yarn.lock
